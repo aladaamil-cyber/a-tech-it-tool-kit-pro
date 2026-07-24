@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="stylesheet" href="style.css">
+
+<title>A Tech Driver Center</title>
+
+<style>
+
+body{
+background:#050816;
+color:white;
+font-family:Arial;
+padding:20px;
+}
+
+h1{
+text-align:center;
+color:#00bfff;
+text-shadow:0 0 20px #00bfff;
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:#111827;
+width:250px;
+padding:20px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 0 15px #00bfff55;
+}
+
+button{
+background:#00bfff;
+border:none;
+padding:12px 25px;
+border-radius:20px;
+font-weight:bold;
+}
+
+a{
+text-decoration:none;
+}
+
+</style>
+
+</head>
+<script>
+
+function searchDriver(){
+
+let input=document
+.getElementById("search")
+.value
+.toLowerCase();
+
+
+let cards=document
+.getElementsByClassName("card");
+
+
+for(let i=0;i<cards.length;i++){
+
+let text=cards[i]
+.innerText
+.toLowerCase();
+
+
+if(text.includes(input)){
+cards[i].style.display="block";
+}
+
+else{
+cards[i].style.display="none";
+}
+
+}
+
+}
+
+</script>
+<footer>
+
+<h2>⚡ A TECH</h2>
+
+<p>IT TOOL KIT PRO</p>
+
+<p>
+💻 Laptop & Desktop Repair |
+📷 CCTV Support |
+🌐 Network Setup
+</p>
+
+<p>
+📱 WhatsApp: 8866882726
+</p>
+
+<p>
+👨‍💻 Developed by Aamil Alad
+</p>
+
+<div>
+© 2026 A Tech. All Rights Reserved.
+</div>
+
+</footer>
+
+
+<style>
+
+footer{
+
+margin-top:40px;
+padding:30px;
+background:#111827;
+text-align:center;
+border-top:2px solid #00bfff;
+box-shadow:0 0 20px #00bfff55;
+
+}
+
+footer h2{
+
+color:#00bfff;
+font-size:35px;
+text-shadow:0 0 20px #00bfff;
+
+}
+
+footer p{
+
+color:white;
+line-height:1.8;
+
+}
+
+footer div{
+
+color:#aaa;
+margin-top:15px;
+
+}
+
+</style>
+<body>
+  
+
+<h1>💻 A TECH DRIVER CENTER</h1>
+<input 
+type="text" 
+id="search"
+placeholder="🔍 Search Driver..."
+onkeyup="searchDriver()"
+style="
+width:90%;
+padding:15px;
+margin:20px auto;
+display:block;
+border-radius:20px;
+font-size:16px;">
+
+
+<div class="container">
+
+
+<!-- Printer -->
+
+<div class="card">
+<h2>🖨️ HP Printer</h2>
+<p>Printer Driver</p>
+<a href="https://support.hp.com" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<div class="card">
+<h2>🖨️ Canon Printer</h2>
+<p>Printer Driver</p>
+<a href="https://www.canon-europe.com/support/" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<div class="card">
+<h2>🖨️ Epson Printer</h2>
+<p>Printer Driver</p>
+<a href="https://www.epson.com/support" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<div class="card">
+<h2>🖨️ Brother Printer</h2>
+<p>Printer Driver</p>
+<a href="https://support.brother.com" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<!-- Laptop -->
+
+
+<div class="card">
+<h2>💻 HP Laptop</h2>
+<p>Laptop Driver</p>
+<a href="https://support.hp.com" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<div class="card">
+<h2>💻 Dell Laptop</h2>
+<p>Laptop Driver</p>
+<a href="https://www.dell.com/support" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<div class="card">
+<h2>💻 Lenovo Laptop</h2>
+<p>Laptop Driver</p>
+<a href="https://support.lenovo.com" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<div class="card">
+<h2>💻 ASUS Laptop</h2>
+<p>Laptop Driver</p>
+<a href="https://www.asus.com/support/" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<!-- Graphics -->
+
+
+<div class="card">
+<h2>🎮 NVIDIA</h2>
+<p>Graphics Driver</p>
+<a href="https://www.nvidia.com/download/" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<div class="card">
+<h2>🎮 AMD Radeon</h2>
+<p>Graphics Driver</p>
+<a href="https://www.amd.com/en/support" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<div class="card">
+<h2>🎮 Intel Graphics</h2>
+<p>Graphics Driver</p>
+<a href="https://www.intel.com/content/www/us/en/download-center/home.html" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<!-- Network -->
+
+
+<div class="card">
+<h2>🌐 LAN Driver</h2>
+<p>Ethernet Driver</p>
+<a href="https://www.intel.com/content/www/us/en/download-center/home.html" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<div class="card">
+<h2>📶 WiFi Driver</h2>
+<p>Wireless Driver</p>
+<a href="https://www.intel.com/content/www/us/en/download-center/home.html" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<div class="card">
+<h2>🔵 Bluetooth</h2>
+<p>Bluetooth Driver</p>
+<a href="https://www.intel.com/content/www/us/en/download-center/home.html" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<!-- Other -->
+
+
+<div class="card">
+<h2>🔊 Audio Driver</h2>
+<p>Sound Driver</p>
+<a href="https://www.realtek.com/Download" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<div class="card">
+<h2>⚙️ Chipset Driver</h2>
+<p>Motherboard Driver</p>
+<a href="https://www.intel.com/content/www/us/en/download-center/home.html" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+<div class="card">
+<h2>🖱️ Touchpad</h2>
+<p>Laptop Touchpad Driver</p>
+<a href="https://support.hp.com" target="_blank">
+<button>Download</button>
+</a>
+</div>
+
+
+</div>
+
+</body>
+</html>

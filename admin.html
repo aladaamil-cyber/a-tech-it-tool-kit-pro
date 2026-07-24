@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>A Tech Admin Portal</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+background:#050816;
+display:flex;
+align-items:center;
+justify-content:center;
+overflow:hidden;
+color:white;
+}
+
+/* Floating lights */
+.circle{
+position:absolute;
+border-radius:50%;
+background:#00bfff;
+filter:blur(80px);
+opacity:.5;
+animation:float 6s infinite alternate;
+}
+
+.c1{
+width:250px;
+height:250px;
+top:10%;
+left:10%;
+}
+
+.c2{
+width:300px;
+height:300px;
+bottom:10%;
+right:10%;
+}
+
+@keyframes float{
+from{
+transform:translateY(-30px);
+}
+to{
+transform:translateY(50px);
+}
+}
+
+
+.login{
+
+width:350px;
+padding:35px;
+background:rgba(255,255,255,.08);
+border:1px solid rgba(0,191,255,.5);
+border-radius:25px;
+backdrop-filter:blur(15px);
+box-shadow:0 0 40px #00bfff;
+text-align:center;
+animation:show 1s;
+}
+
+
+@keyframes show{
+from{
+opacity:0;
+transform:scale(.7);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+
+.logo{
+
+font-size:45px;
+font-weight:bold;
+color:#00bfff;
+text-shadow:0 0 20px #00bfff;
+animation:pulse 2s infinite;
+}
+
+
+@keyframes pulse{
+50%{
+text-shadow:0 0 40px #00bfff;
+}
+}
+
+
+h2{
+margin:10px 0;
+}
+
+
+input{
+
+width:100%;
+padding:15px;
+margin:10px 0;
+border-radius:12px;
+border:none;
+outline:none;
+
+}
+
+
+button{
+
+width:100%;
+padding:15px;
+margin-top:15px;
+border:none;
+border-radius:12px;
+background:#00bfff;
+font-weight:bold;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+
+}
+
+
+button:hover{
+
+transform:scale(1.05);
+box-shadow:0 0 25px #00bfff;
+
+}
+
+
+.small{
+
+margin-top:20px;
+color:#aaa;
+font-size:14px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="circle c1"></div>
+<div class="circle c2"></div>
+
+
+<div class="login">
+
+<div class="logo">
+A TECH
+</div>
+
+<h2>Admin Portal</h2>
+
+<p>IT Technician Management System</p>
+
+
+<input type="text" placeholder="👤 Username">
+
+
+<input type="password" placeholder="🔒 Password">
+
+
+<button>
+LOGIN 🚀
+</button>
+
+
+<div class="small">
+
+Powered by A Tech<br>
+Developed by Aamil Alad
+
+</div>
+
+
+</div>
+
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>A Tech Logo Animation</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+height:100vh;
+background:#020617;
+display:flex;
+align-items:center;
+justify-content:center;
+overflow:hidden;
+}
+
+
+/* Background Glow */
+body:before{
+content:"";
+position:absolute;
+width:300px;
+height:300px;
+background:#00bfff;
+filter:blur(120px);
+animation:glow 4s infinite alternate;
+}
+
+@keyframes glow{
+from{
+transform:scale(.8);
+}
+to{
+transform:scale(1.4);
+}
+}
+
+
+.logo{
+position:relative;
+text-align:center;
+animation:float 3s infinite;
+}
+
+
+@keyframes float{
+50%{
+transform:translateY(-15px);
+}
+}
+
+
+.logo h1{
+
+font-size:70px;
+color:#00bfff;
+letter-spacing:8px;
+
+text-shadow:
+0 0 10px #00bfff,
+0 0 30px #00bfff,
+0 0 60px #008cff;
+
+animation:power 1.5s infinite alternate;
+
+}
+
+
+@keyframes power{
+
+from{
+filter:brightness(1);
+}
+
+to{
+filter:brightness(2);
+}
+
+}
+
+
+.logo p{
+
+color:white;
+font-size:22px;
+letter-spacing:6px;
+margin-top:15px;
+
+animation:slide 2s;
+
+}
+
+
+@keyframes slide{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+
+.line{
+
+width:250px;
+height:3px;
+background:#00bfff;
+margin:20px auto;
+box-shadow:0 0 20px #00bfff;
+animation:line 2s infinite;
+
+}
+
+
+@keyframes line{
+
+50%{
+width:100px;
+}
+
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="logo">
+
+<h1>⚡ A TECH</h1>
+
+<div class="line"></div>
+
+<p>IT TOOL KIT PRO</p>
+
+</div>
+
+
+</body>
+</html>
